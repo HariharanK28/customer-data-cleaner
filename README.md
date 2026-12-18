@@ -44,3 +44,4 @@ The valid customer records are saved in `cleaned_customers.json`.
 
 
 Learning Git and GitHub as part of my FDE journey.
+This project demonstrates basic Git and GitHub collaboration.

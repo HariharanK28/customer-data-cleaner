@@ -41,3 +41,6 @@ The valid customer records are saved in `cleaned_customers.json`.
 - JSON
 - Logging
 - Object-Oriented Programming (OOP)
+
+
+Learning Git and GitHub as part of my FDE journey.
